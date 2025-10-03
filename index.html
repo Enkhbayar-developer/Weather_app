@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather app</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <ul class="weather">
+        <li>
+          <input
+            type="text"
+            class="wtsearchinput"
+            placeholder="enter city name..."
+          />
+          <div class="btn-wrapper">
+            <button class="wtsearchbtn">
+              <i class="fa-solid fa-search"></i>
+            </button>
+            <span class="tooltip">Search</span>
+          </div>
+          <div class="btn-wrapper">
+            <button class="wttrackloc">
+              <i class="fa-solid fa-location"></i>
+            </button>
+            <span class="tooltip">Track location</span>
+          </div>
+        </li>
+        <li class="wtlocation"></li>
+        <li class="wtdate"></li>
+        <li class="wttemp"></li>
+        <li><img class="wtcond_img" src="" alt="" /></li>
+        <li class="wtcondition"></li>
+        <li>
+          <div class="btn-wrapper">
+            <button class="refreshbtn">
+              <!-- <img src="img/refresh.png" alt="" /> Refresh -->
+              <i class="fa-solid fa-arrows-rotate"></i>
+            </button>
+            <span class="tooltip">Refresh</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
